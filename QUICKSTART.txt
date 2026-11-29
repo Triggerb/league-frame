@@ -1,0 +1,29 @@
+LEAGUE FRAME — Windows x64
+
+You only need LeagueFrame.exe. No installer or separate .NET installation is needed.
+Extract the ZIP first and keep the executable in a folder of your choice.
+
+1. Double-click LeagueFrame.exe. It runs in the system tray beside the clock
+   (look inside the hidden-icons arrow if necessary).
+2. Double-click its tray icon to open Position setup. Choose your monitor,
+   drag the blue game area where you want it, and click Save position.
+   Set this up before launching a game: placement is locked during matches.
+3. In League's in-game Video settings, use Windowed and 1920x1080.
+4. The actual game is framed automatically. The launcher is ignored.
+   Alt+Tab hides the surroundings; returning to League restores them.
+   Closing the game removes the surroundings and waits for the next match.
+
+Right-click the tray icon for Pure black, Slow aurora, Audio-reactive aurora,
+Champion health, Preview, optional Start with Windows, or Exit.
+
+Audio mode follows all sound on the default output device, including game audio.
+Only the selected game monitor is covered. Smaller monitors clamp the game size.
+Exclusive fullscreen is not supported; choose Windowed.
+
+Settings stay on your own PC in %LOCALAPPDATA%\LeagueFrame.
+You do not need the developer's settings, a GitHub account, or Tailscale to use it.
+
+To stop the utility, right-click its tray icon and choose Exit.
+To uninstall, uncheck Start with Windows if enabled, exit, then delete the EXE.
+
+This is an unsigned personal utility. It is not affiliated with Riot Games.
